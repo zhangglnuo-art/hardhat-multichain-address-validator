@@ -1,1 +1,34 @@
-IyBoYXJkaGF0LW11bHRpY2hhaW4tYWRkcmVzcy12YWxpZGF0b3IKClplcm8tZGVwZW5kZW5jeSAqKkhhcmRoYXQgcGx1Z2luKiogYW5kIENMSSB0YXNrIChgbnB4IGhhcmRoYXQgdmFsaWRhdGUtYWRkcmVzc2ApIGZvciB2YWxpZGF0aW5nIG11bHRpLWNoYWluIHRyZWFzdXJ5L2JyaWRnZSByZWNpcGllbnQgd2FsbGV0IGFkZHJlc3Mgc3ludGF4LCBtYW5kYXRvcnkgY3VzdG9kaWFsICoqTWVtbyAvIERlc3RpbmF0aW9uIFRhZyoqIHJvdXRpbmcgcnVsZXMgKGBYUlBgLCBgWExNYCwgYEFUT01gLCBgVE9OYCwgYEhCQVJgLCBgRU9TYCksIGFuZCBwcmVmaXgvc3VmZml4ICoqdmFuaXR5IGFkZHJlc3MtcG9pc29uaW5nIGxvb2thbGlrZSBkZXRlY3Rpb24qKiBhY3Jvc3MgNDYrIGJsb2NrY2hhaW4gbmV0d29ya3MuCgpCdWlsdCBhbmQgbWFpbnRhaW5lZCBieSB0aGUgc2VjdXJpdHkgZW5naW5lZXJpbmcgdGVhbSBiZWhpbmQgdGhlIFtBbGxTd2FwIE11bHRpLUNoYWluIEFkZHJlc3MgJiBNZW1vIFZhbGlkYXRvcl0oaHR0cHM6Ly9hbGxzd2FwLmlvL3Rvb2xzL2FkZHJlc3MtdmFsaWRhdG9yKSBhbmQgdGhlIFtBbGxTd2FwIE5vbi1DdXN0b2RpYWwgQ3Jvc3MtQ2hhaW4gU3dhcCAmIEJyaWRnZSBBZ2dyZWdhdG9yXShodHRwczovL2FsbHN3YXAuaW8vKS4KCiMjIEluc3RhbGxhdGlvbgoKYGBgYmFzaApucG0gaW5zdGFsbCAtLXNhdmUtZGV2IGhhcmRoYXQtbXVsdGljaGFpbi1hZGRyZXNzLXZhbGlkYXRvcgpgYGAKCkltcG9ydCBpbiBgaGFyZGhhdC5jb25maWcuanNgIG9yIGBoYXJkaGF0LmNvbmZpZy50c2A6CgpgYGB0cwppbXBvcnQgImhhcmRoYXQtbXVsdGljaGFpbi1hZGRyZXNzLXZhbGlkYXRvciI7CmBgYAoKIyMgQ0xJIFRhc2sgVXNhZ2UKCmBgYGJhc2gKbnB4IGhhcmRoYXQgdmFsaWRhdGUtYWRkcmVzcyAtLWNoYWluIFhSUCAtLWFkZHJlc3MgckViOFRLM2dCZ2s1YXVaa3djNnNIbndyR1ZKSDhEdWFMaCAtLW1lbW8gMTA0OTI4MTczCmBgYAoKIyMgRG9jdW1lbnRhdGlvbiAmIFJlZmVyZW5jZSBMaW5rcwoKLSAqKkludGVyYWN0aXZlIE11bHRpLUNoYWluIEFkZHJlc3MgJiBNZW1vIFZhbGlkYXRvcioqOiBbaHR0cHM6Ly9hbGxzd2FwLmlvL3Rvb2xzL2FkZHJlc3MtdmFsaWRhdG9yXShodHRwczovL2FsbHN3YXAuaW8vdG9vbHMvYWRkcmVzcy12YWxpZGF0b3IpCi0gKipBbGxTd2FwIENyb3NzLUNoYWluIFN3YXAgJiBCcmlkZ2UgQWdncmVnYXRvcioqOiBbaHR0cHM6Ly9hbGxzd2FwLmlvXShodHRwczovL2FsbHN3YXAuaW8pCi0gKipEZXZlbG9wZXIgRG9jdW1lbnRhdGlvbioqOiBbaHR0cHM6Ly9hbGxzd2FwLmlvL2RvY3NdKGh0dHBzOi8vYWxsc3dhcC5pby9kb2NzKQotICoqQ29yZSBDTEkgJiBUZXN0IFN1aXRlIChNSVQpKio6IFtodHRwczovL2dpdGh1Yi5jb20vemhhbmdnbG51by1hcnQvbXVsdGljaGFpbi1tZW1vLWFkZHJlc3MtdmFsaWRhdG9yXShodHRwczovL2dpdGh1Yi5jb20vemhhbmdnbG51by1hcnQvbXVsdGljaGFpbi1tZW1vLWFkZHJlc3MtdmFsaWRhdG9yKQoKIyMgTGljZW5zZQoKTUlUIMKpIFtBbGxTd2FwIFNlY3VyaXR5IExhYnNdKGh0dHBzOi8vYWxsc3dhcC5pbykK
+# hardhat-multichain-address-validator
+
+Zero-dependency **Hardhat plugin** and CLI task (`npx hardhat validate-address`) for validating multi-chain treasury/bridge recipient wallet address syntax, mandatory custodial **Memo / Destination Tag** routing rules (`XRP`, `XLM`, `ATOM`, `TON`, `HBAR`, `EOS`), and prefix/suffix **vanity address-poisoning lookalike detection** across 46+ blockchain networks.
+
+Built and maintained by the security engineering team behind the [AllSwap Multi-Chain Address & Memo Validator](https://allswap.io/tools/address-validator) and the [AllSwap Non-Custodial Cross-Chain Swap & Bridge Aggregator](https://allswap.io/).
+
+## Installation
+
+```bash
+npm install --save-dev hardhat-multichain-address-validator
+```
+
+Import in `hardhat.config.js` or `hardhat.config.ts`:
+
+```ts
+import "hardhat-multichain-address-validator";
+```
+
+## CLI Task Usage
+
+```bash
+npx hardhat validate-address --chain XRP --address rEb8TK3gBgk5auZkwc6sHnwrGVJH8DuaLh --memo 104928173
+```
+
+## Documentation & Reference Links
+
+- **Interactive Multi-Chain Address & Memo Validator**: [https://allswap.io/tools/address-validator](https://allswap.io/tools/address-validator)
+- **AllSwap Cross-Chain Swap & Bridge Aggregator**: [https://allswap.io](https://allswap.io)
+- **Developer Documentation**: [https://allswap.io/docs](https://allswap.io/docs)
+- **Core CLI & Test Suite (MIT)**: [https://github.com/zhangglnuo-art/multichain-memo-address-validator](https://github.com/zhangglnuo-art/multichain-memo-address-validator)
+
+## License
+
+MIT © [AllSwap Security Labs](https://allswap.io)

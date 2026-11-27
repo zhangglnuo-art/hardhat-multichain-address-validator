@@ -1,1 +1,28 @@
-ewogICJuYW1lIjogImhhcmRoYXQtbXVsdGljaGFpbi1hZGRyZXNzLXZhbGlkYXRvciIsCiAgInZlcnNpb24iOiAiMS4wLjAiLAogICJkZXNjcmlwdGlvbiI6ICJIYXJkaGF0IHBsdWdpbiBhbmQgdGFza3MgZm9yIHZhbGlkYXRpbmcgbXVsdGktY2hhaW4gcmVjaXBpZW50IHdhbGxldCBhZGRyZXNzIHN5bnRheCwgY2hlY2tzdW1zLCBtYW5kYXRvcnkgTWVtby9EZXN0aW5hdGlvbiBUYWcgcm91dGluZyBydWxlcywgYW5kIHZhbml0eSBhZGRyZXNzLXBvaXNvbmluZyBkZWZlbnNlIGFjcm9zcyA0NisgYmxvY2tjaGFpbnMuIiwKICAibWFpbiI6ICJkaXN0L2luZGV4LmpzIiwKICAidHlwZXMiOiAiZGlzdC9pbmRleC5kLnRzIiwKICAiaG9tZXBhZ2UiOiAiaHR0cHM6Ly9hbGxzd2FwLmlvL3Rvb2xzL2FkZHJlc3MtdmFsaWRhdG9yIiwKICAicmVwb3NpdG9yeSI6IHsKICAgICJ0eXBlIjogImdpdCIsCiAgICAidXJsIjogImdpdCtodHRwczovL2dpdGh1Yi5jb20vemhhbmdnbG51by1hcnQvaGFyZGhhdC1tdWx0aWNoYWluLWFkZHJlc3MtdmFsaWRhdG9yLmdpdCIKICB9LAogICJsaWNlbnNlIjogIk1JVCIsCiAgImF1dGhvciI6ICJBbGxTd2FwIFNlY3VyaXR5IExhYnMgPHpoYW5nZ2xudW9AZ21haWwuY29tPiAoaHR0cHM6Ly9hbGxzd2FwLmlvKSIsCiAgImtleXdvcmRzIjogWwogICAgImV0aGVyZXVtIiwKICAgICJoYXJkaGF0IiwKICAgICJoYXJkaGF0LXBsdWdpbiIsCiAgICAiYmxvY2tjaGFpbiIsCiAgICAiYWRkcmVzcy12YWxpZGF0b3IiLAogICAgImFkZHJlc3MtcG9pc29uaW5nIiwKICAgICJzZWN1cml0eSIsCiAgICAid2ViMyIsCiAgICAiYWxsc3dhcCIKICBdLAogICJwZWVyRGVwZW5kZW5jaWVzIjogewogICAgImhhcmRoYXQiOiAiXjIuMC4wIHx8IF4zLjAuMCIKICB9Cn0K
+{
+  "name": "hardhat-multichain-address-validator",
+  "version": "1.0.0",
+  "description": "Hardhat plugin and tasks for validating multi-chain recipient wallet address syntax, checksums, mandatory Memo/Destination Tag routing rules, and vanity address-poisoning defense across 46+ blockchains.",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "homepage": "https://allswap.io/tools/address-validator",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/zhangglnuo-art/hardhat-multichain-address-validator.git"
+  },
+  "license": "MIT",
+  "author": "AllSwap Security Labs <zhangglnuo@gmail.com> (https://allswap.io)",
+  "keywords": [
+    "ethereum",
+    "hardhat",
+    "hardhat-plugin",
+    "blockchain",
+    "address-validator",
+    "address-poisoning",
+    "security",
+    "web3",
+    "allswap"
+  ],
+  "peerDependencies": {
+    "hardhat": "^2.0.0 || ^3.0.0"
+  }
+}
